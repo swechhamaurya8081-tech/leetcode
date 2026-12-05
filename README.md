@@ -40,6 +40,7 @@
 | [0136-single-number](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0217-contains-duplicate) |
 | [0240-search-a-2d-matrix-ii](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0283-move-zeroes) |
@@ -61,6 +62,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0268-missing-number) |
 | [0409-longest-palindrome](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0409-longest-palindrome) |
 | [0771-jewels-and-stones](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0771-jewels-and-stones) |
@@ -82,6 +84,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
