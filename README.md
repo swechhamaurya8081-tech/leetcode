@@ -34,6 +34,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0268-missing-number) |
 | [0867-transpose-matrix](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0867-transpose-matrix) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1470-shuffle-the-array) |
 | [1512-number-of-good-pairs](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1539-kth-missing-positive-number](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1539-kth-missing-positive-number) |
