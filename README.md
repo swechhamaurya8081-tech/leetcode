@@ -9,6 +9,7 @@
 | [0048-rotate-image](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0268-missing-number) |
+| [1512-number-of-good-pairs](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1512-number-of-good-pairs) |
 | [2469-convert-the-temperature](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/2469-convert-the-temperature) |
 ## String
 |  |
@@ -31,6 +32,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0268-missing-number) |
 | [0867-transpose-matrix](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0867-transpose-matrix) |
+| [1512-number-of-good-pairs](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1539-kth-missing-positive-number](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1539-kth-missing-positive-number) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [1920-build-array-from-permutation](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1920-build-array-from-permutation) |
@@ -42,6 +44,7 @@
 | ------- |
 | [0268-missing-number](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0268-missing-number) |
 | [0409-longest-palindrome](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0409-longest-palindrome) |
+| [1512-number-of-good-pairs](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Binary Search
 |  |
@@ -106,4 +109,8 @@
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0409-longest-palindrome) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
