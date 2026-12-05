@@ -51,6 +51,7 @@
 | [0905-sort-array-by-parity](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1470-shuffle-the-array](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1470-shuffle-the-array) |
 | [1512-number-of-good-pairs](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1539-kth-missing-positive-number](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1539-kth-missing-positive-number) |
@@ -96,6 +97,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0905-sort-array-by-parity](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0922-sort-array-by-parity-ii) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -170,4 +172,8 @@
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0219-contains-duplicate-ii) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 <!---LeetCode Topics End-->
