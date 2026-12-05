@@ -29,6 +29,7 @@
 ## Array
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0054-spiral-matrix) |
@@ -77,6 +78,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0042-trapping-rain-water) |
 | [0189-rotate-array](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0283-move-zeroes) |
