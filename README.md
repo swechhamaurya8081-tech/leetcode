@@ -49,6 +49,7 @@
 | [0485-max-consecutive-ones](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0867-transpose-matrix](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0867-transpose-matrix) |
 | [0905-sort-array-by-parity](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0905-sort-array-by-parity) |
+| [0922-sort-array-by-parity-ii](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1470-shuffle-the-array) |
 | [1512-number-of-good-pairs](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1512-number-of-good-pairs) |
@@ -94,6 +95,7 @@
 | [0268-missing-number](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0905-sort-array-by-parity](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0905-sort-array-by-parity) |
+| [0922-sort-array-by-parity-ii](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0922-sort-array-by-parity-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -104,6 +106,7 @@
 | [0283-move-zeroes](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0283-move-zeroes) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0905-sort-array-by-parity](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0905-sort-array-by-parity) |
+| [0922-sort-array-by-parity-ii](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0922-sort-array-by-parity-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
