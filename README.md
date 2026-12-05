@@ -21,6 +21,7 @@
 | [1832-check-if-the-sentence-is-pangram](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2942-find-words-containing-character](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/2942-find-words-containing-character) |
+| [3110-score-of-a-string](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/3110-score-of-a-string) |
 ## Array
 |  |
 | ------- |
