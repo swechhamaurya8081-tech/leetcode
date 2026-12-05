@@ -9,6 +9,7 @@
 | [0048-rotate-image](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0268-missing-number) |
+| [2469-convert-the-temperature](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/2469-convert-the-temperature) |
 ## String
 |  |
 | ------- |
