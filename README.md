@@ -37,6 +37,7 @@
 | [0189-rotate-array](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0189-rotate-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0283-move-zeroes) |
 | [0867-transpose-matrix](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0867-transpose-matrix) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/1470-shuffle-the-array) |
@@ -78,6 +79,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0042-trapping-rain-water) |
 | [0189-rotate-array](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/swechhamaurya8081-tech/leetcode/tree/master/0283-move-zeroes) |
 ## Dynamic Programming
 |  |
 | ------- |
